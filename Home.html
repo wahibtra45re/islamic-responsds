@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="am">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>በዚህ ድኅረ ገፆ የተዳሰሱ ነጥቦች</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Ethiopic&display=swap" rel="stylesheet">
+
+<style>
+
+body{
+margin:0;
+font-family:"Noto Sans Ethiopic",Arial,sans-serif;
+background:linear-gradient(to bottom,#0f2027,#203a43,#2c7744);
+color:white;
+min-height:100vh;
+}
+
+/* HEADER */
+
+.header{
+text-align:center;
+padding:40px 20px;
+animation:fadeDown 1.5s;
+}
+
+.header h1{
+font-size:32px;
+margin-bottom:10px;
+}
+
+.header p{
+font-size:16px;
+opacity:0.9;
+}
+
+/* NAVBAR */
+
+.navbar{
+width:100%;
+text-align:center;
+padding:15px;
+background:rgba(0,0,0,0.45);
+position:sticky;
+top:0;
+backdrop-filter:blur(5px);
+}
+
+.navbar a{
+display:inline-block;
+margin:5px 10px;
+padding:10px 22px;
+background:#2c7744;
+color:white;
+text-decoration:none;
+font-size:16px;
+border-radius:25px;
+transition:0.3s;
+}
+
+.navbar a:hover{
+background:#ffd700;
+color:black;
+transform:translateY(-3px) scale(1.05);
+}
+
+/* CONTENT BOX */
+
+.container{
+width:90%;
+max-width:900px;
+margin:40px auto 80px;
+background:rgba(255,255,255,0.95);
+color:#222;
+padding:30px;
+border-radius:20px;
+box-shadow:0 10px 25px rgba(0,0,0,0.4);
+animation:fadeUp 1.5s;
+}
+
+/* LIST */
+
+.islamic-list{
+list-style:none;
+padding:0;
+margin:0;
+}
+
+.islamic-list li{
+margin-bottom:10px;
+}
+
+.islamic-list li a{
+display:block;
+padding:12px 15px;
+background:#f4f9f6;
+color:#222;
+text-decoration:none;
+font-size:17px;
+border-left:6px solid #2c7744;
+border-radius:8px;
+transition:0.3s;
+}
+
+.islamic-list li a:hover{
+background:#2c7744;
+color:white;
+transform:translateX(6px);
+}
+
+/* CRESCENT */
+
+.moon{
+position:fixed;
+top:40px;
+right:60px;
+width:90px;
+height:90px;
+background:white;
+border-radius:50%;
+opacity:0.8;
+}
+
+.moon::after{
+content:"";
+position:absolute;
+top:12px;
+left:25px;
+width:90px;
+height:90px;
+background:#203a43;
+border-radius:50%;
+}
+
+/* MOSQUE FOOTER */
+
+.footer{
+position:fixed;
+bottom:0;
+width:100%;
+height:110px;
+background:#0f2027;
+clip-path:polygon(
+0% 100%,0% 55%,15% 55%,20% 35%,25% 55%,
+45% 55%,50% 30%,55% 55%,75% 55%,80% 40%,
+85% 55%,100% 55%,100% 100%
+);
+}
+
+/* ANIMATIONS */
+
+@keyframes fadeUp{
+from{opacity:0; transform:translateY(40px);}
+to{opacity:1; transform:translateY(0);}
+}
+
+@keyframes fadeDown{
+from{opacity:0; transform:translateY(-40px);}
+to{opacity:1; transform:translateY(0);}
+}
+
+/* MOBILE */
+
+@media(max-width:600px){
+
+.header h1{
+font-size:24px;
+}
+
+.container{
+padding:20px;
+}
+
+.navbar a{
+padding:8px 16px;
+font-size:14px;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="header">
+<h1>بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيم</h1>
+<p>በዚህ ድህረ ገፅ የተዳሰሱ ነጥቦች</p>
+</div>
+
+<div class="navbar">
+<a href="Index.html">🏠 Home</a>
+<a href="contact.html">✉ Contact</a>
+</div>
+
+<div class="container">
+
+<ul class="islamic-list">
+
+<li><a href="About.html#item1">1. እስላም</a></li>
+<li><a href="About.html#item2">2. እስልምና የተፈጥሮ ሀይማኖት</a></li>
+<li><a href="About.html#item3">3. የነቢያት ሀይማኖት</a></li>
+<li><a href="About.html#item4">4. የነቢያት ጥሪ</a></li>
+<li><a href="About.html#item5">5. የሙስሊሞች መጀመሪያ</a></li>
+<li><a href="About.html#item6">6. በእኔ የሚሰራውን አላውቅም?</a></li>
+<li><a href="About.html#item7">7. ገለባ ክስ</a></li>
+<li><a href="About.html#item8">8. አሏህን በወጣት መልክ አየሁት</a></li>
+<li><a href="About.html#item9">9. የቁርኣን አሕሩፎች</a></li>
+<li><a href="About.html#item10">10. ቂርኣት</a></li>
+<li><a href="About.html#item11">11. እውን በእስልምና እየሱስ ተሰቀለ?</a></li>
+<li><a href="About.html#item12">12. የቀጠለ</a></li>
+<li><a href="About.html#item13">13. አሏህ</a></li>
+<li><a href="About.html#item14">14. አስ-ሶመድ</a></li>
+<li><a href="About.html#item15">15. እኔ ጂብሪል ነኝ?</a></li>
+<li><a href="About.html#item16">16. ሴቶች በእስልምና</a></li>
+<li><a href="About.html#item17">17. አዳምን በራሱ መልክ</a></li>
+<li><a href="About.html#item18">18. ሴቶች ➊</a></li>
+<li><a href="About.html#item19">19. ሴቶች ➋</a></li>
